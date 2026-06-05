@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alireza Hadi | Senior System Administrator</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        /* Reset */
+        * {margin:0; padding:0; box-sizing:border-box;}
+        body {font-family: 'Roboto', sans-serif; line-height:1.6; background-color:#f5f6fa; color:#333;}
+        a {text-decoration:none; color:inherit;}
+
+        /* Header */
+        header {background:#0a3d62; color:white; padding:1rem 2rem; display:flex; justify-content:space-between; align-items:center; position:sticky; top:0; z-index:1000;}
+        header nav a {margin-left:1.5rem; color:white; font-weight:500;}
+
+        /* Hero Section */
+        .hero {display:flex; flex-wrap:wrap; align-items:center; justify-content:center; padding:4rem 2rem; background:#1e3799; color:white;}
+        .hero img {border-radius:50%; width:180px; height:180px; margin-right:2rem;}
+        .hero .hero-text {max-width:600px;}
+        .hero h1 {font-size:2rem; margin-bottom:0.5rem;}
+        .hero p {margin-bottom:1.5rem;}
+        .hero .cta a {background:#f1c40f; color:#0a3d62; padding:0.75rem 1.5rem; margin-right:1rem; border-radius:5px; font-weight:bold; transition:0.3s;}
+        .hero .cta a:hover {opacity:0.8;}
+
+        /* Sections */
+        section {padding:4rem 2rem; max-width:1000px; margin:0 auto;}
+        section h2 {color:#0a3d62; margin-bottom:2rem; text-align:center;}
+        .section-content {display:flex; flex-wrap:wrap; justify-content:space-between;}
+        .card {background:white; padding:1.5rem; margin:1rem; border-radius:10px; box-shadow:0 4px 8px rgba(0,0,0,0.1); flex:1 1 300px;}
+        .card h3 {margin-bottom:1rem; color:#0a3d62;}
+
+        /* Skills Bars */
+        .skill {margin-bottom:1rem;}
+        .skill-name {margin-bottom:0.5rem; font-weight:bold;}
+        .skill-bar {background:#dcdde1; border-radius:5px; overflow:hidden;}
+        .skill-bar div {height:12px; background:#1e3799; width:0; transition:width 1s ease-in-out;}
+
+        /* Projects */
+        .projects {display:flex; flex-wrap:wrap; justify-content:center;}
+        .projects .card {flex:1 1 300px;}
+
+        /* Contact Form */
+        form {display:flex; flex-direction:column;}
+        form input, form textarea {padding:0.75rem; margin-bottom:1rem; border-radius:5px; border:1px solid #ccc;}
+        form button {background:#1e3799; color:white; padding:0.75rem; font-weight:bold; border:none; border-radius:5px; cursor:pointer; transition:0.3s;}
+        form button:hover {opacity:0.8;}
+
+        /* Footer */
+        footer {text-align:center; padding:2rem; background:#0a3d62; color:white; margin-top:2rem;}
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h2>Alireza Hadi</h2>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#resume">Resume</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <img src="AlirezaHadi.jpg" alt="Alireza Hadi ">
+        <div class="hero-text">
+            <h1> Cloud Engineer | Infrastructure Specialist | System Administrator | Projektmanager
+            </h1>
+            <p>19+ Jahre Erfahrung in Enterprise IT, spezialisiert auf Microsoft Server, Active Directory, Virtualisierung und Cloud (Azure). Derzeit Vertiefung in Cloud & DevOps am DCI Deutschland.</p>
+            <div class="cta">
+                <a href="#resume">Download CV</a>
+                <a href="#projects">View Projects</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2>About Me</h2>
+        <p>Senior Systemadministrator mit über 19 Jahren Erfahrung in Planung, Implementierung und Verwaltung von Enterprise-IT-Infrastrukturen. Spezialisierung auf Microsoft-Serverumgebungen, Active Directory, Virtualisierung, sichere Netzwerk- und Wireless-Infrastrukturen. Laufende Weiterbildung im Bereich Microsoft Azure, Cloud-Infrastruktur, Docker & DevOps am DCI Deutschland.</p>
+    </section>
+
+    <!-- Resume Section -->
+    <section id="resume">
+        <h2>Resume / Experience</h2>
+        <div class="section-content">
+            <div class="card">
+                <h3>Weiterbildungspaket Digitale Transformation – IT, Cloud & KI <br>(Vertiefung: IT-Systemadministration & Cloud Engineer Microsoft)  (Des.2025-heute)</h3>
+                <p>     Vertiefung in Microsoft Azure Administration, Microsoft 365, Docker & Container-Technologien.
+                        Grundkenntnisse in DevOps-Praktiken und Cloud-Infrastrukturmanagement.
+                        Praktische Übungen: Cloud-Migrationen, Virtualisierung, Infrastrukturautomatisierung.</p>
+            </div>
+
+            <div class="card">
+                <h3>Head of IT & Infrastruktur | Kia Electronics Spadana (2008–2024)</h3>
+                <p>Leitung der IT-Abteilung, Verwaltung der Enterprise-Netzwerkinfrastruktur, Projektleitung, Routing/Switching, NAS/SAN Storage, CCTV & industrielle Netzwerke.</p>
+            </div>
+            <div class="card">
+                <h3>Wireless Network Specialist | Behineh Sazan Asia (2005–2008)</h3>
+                <p>Planung, Aufbau und Wartung von Wireless-Netzinfrastrukturen, Troubleshooting und Support.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <h2>Skills</h2>
+        <div class="card">
+            <h3>Cloud & Virtualization</h3>
+            <div class="skill"><div class="skill-name">Microsoft Azure</div><div class="skill-bar"><div style="width:90%"></div></div></div>
+            <div class="skill"><div class="skill-name">Docker</div><div class="skill-bar"><div style="width:80%"></div></div></div>
+            <div class="skill"><div class="skill-name">VMware / Hyper-V</div><div class="skill-bar"><div style="width:85%"></div></div></div>
+        </div>
+        <div class="card">
+            <h3>Networking & Security</h3>
+            <div class="skill"><div class="skill-name">Active Directory</div><div class="skill-bar"><div style="width:95%"></div></div></div>
+            <div class="skill"><div class="skill-name">Routing & Switching</div><div class="skill-bar"><div style="width:85%"></div></div></div>
+            <div class="skill"><div class="skill-name">VPN & Firewalls</div><div class="skill-bar"><div style="width:80%"></div></div></div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <h2>Projects / Portfolio</h2>
+        <div class="projects">
+            <div class="card">
+                <h3>Azure Migration Lab</h3>
+                <p>Migration von On-Premise Workloads in Azure, Aufbau von VMs, Storage & Networking.
+                    <br> GitHub: <a href="https://alirezahadi-2026.github.io/my-website" target="_blank">git >>>>>></a>
+                </p>
+            </div>
+            <div class="card">
+                <h3>Containerisierung</h3>
+                <p>Einführung von Docker für Entwicklungs- und Testumgebungen.
+                    <br> GitHub: <a href="https://alirezahadi-2026.github.io/my-website" target="_blank">git >>>>>></a>
+                </p>
+            </div>
+            <div class="card">
+                
+                <h3>IT Infrastructure Rollout, Vulnerability Ownership Assistant & AI Career Platform</h3>
+
+                    <p>
+                        <strong>IT Infrastructure Rollout & AIA:</strong>
+                        Planung und Umsetzung eines unternehmensweiten Netzwerk- und Sicherheits-Updates.
+                        <br>
+                        GitHub: <a href="https://alirezahadi-2026.github.io/my-website" target="_blank">git >>>>>></a>
+                        <br><br>
+
+                        <strong>KI-gestützter Vulnerability Ownership Assistant:</strong>
+                        Automatische Analyse eingehender Schwachstellen und Zuordnung zum verantwortlichen System- oder Applikations-Owner.
+                        <br>
+                        GitHub: <a href="https://alirezahadi-2026.github.io/Vuln-mgmt-Run" target="_blank">git >>>>>></a>
+                        <br><br>
+
+                        <strong>AI Career Assistant Platform:</strong>
+                        Entwicklung einer Plattform für KI-gestützte Karriereberatung, Kompetenzanalyse und Bewerbungsunterstützung.
+                        <br>
+                        GitHub: <a href="https://alirezahadi-2026.github.io/ai-career-assistant" target="_blank">git >>>>>></a>
+                    </p>
+                    
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <form>
+            <input type="text" placeholder="Name" required>
+            <input type="email" placeholder="Email" required>
+            <textarea rows="5" placeholder="Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+        <p>Email: <a href="mailto:alirezahadi2005@gmail.com">alirezahadi2005@gmail.com</a> | </p>
+        <p>LinkedIn: <a href="https://www.linkedin.com/in/alireza-hadi-b41a8349" target="_blank">Profile</a> | GitHub: <a href="https://alirezahadi-2026.github.io" target="_blank">Portfolio</a></p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        &copy; 2026 Alireza Hadi. All Rights Reserved.
+    </footer>
+
+    <script>
+        // Animate skill bars
+        window.addEventListener('scroll', function() {
+            const skills = document.querySelectorAll('.skill-bar div');
+            const triggerBottom = window.innerHeight * 0.85;
+            skills.forEach(skill => {
+                const skillTop = skill.getBoundingClientRect().top;
+                if(skillTop < triggerBottom){
+                    skill.style.width = skill.style.width;
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>
